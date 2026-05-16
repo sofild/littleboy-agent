@@ -1,0 +1,1 @@
+{"version":3,"file":"bing.d.ts","sourceRoot":"","sources":["../../../../src/tools/search/engines/bing.ts"],"names":[],"mappings":"AACA,OAAO,EAAE,YAAY,EAAE,YAAY,EAAE,MAAM,WAAW,CAAC;AAEvD,qBAAa,gBAAiB,YAAW,YAAY;IACnD,IAAI,SAAU;IAER,MAAM,CAAC,KAAK,EAAE,MAAM,EAAE,UAAU,GAAE,MAAW,GAAG,OAAO,CAAC,YAAY,EAAE,CAAC;CA8D9E"}

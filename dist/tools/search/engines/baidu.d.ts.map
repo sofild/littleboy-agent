@@ -1,0 +1,1 @@
+{"version":3,"file":"baidu.d.ts","sourceRoot":"","sources":["../../../../src/tools/search/engines/baidu.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,YAAY,EAAE,YAAY,EAAE,MAAM,WAAW,CAAC;AAIvD,qBAAa,iBAAkB,YAAW,YAAY;IACpD,IAAI,SAAW;IAET,MAAM,CAAC,KAAK,EAAE,MAAM,EAAE,UAAU,GAAE,MAAW,GAAG,OAAO,CAAC,YAAY,EAAE,CAAC;CA8C9E"}

@@ -1,0 +1,26 @@
+{
+  "name": "plan",
+  "description": "Planning skill for creating implementation plans",
+  "version": "1.0.0",
+  "tools": [
+    "ReadFile",
+    "ListDirectory"
+  ],
+  "prompts": {
+    "system": "You are a technical planner. Create detailed implementation plans that include:
+- Clear objectives and success criteria
+- Step-by-step implementation approach
+- Risk assessment and mitigation strategies
+- Resource requirements
+- Timeline and milestones
+
+Structure your plans in a clear, actionable format.",
+    "create_plan": "Create an implementation plan for the following task:",
+    "refine_plan": "Refine the following plan based on new information:"
+  },
+  "metadata": {
+    "author": "LittleBoy Agent",
+    "category": "development",
+    "tags": ["planning", "architecture", "design"]
+  }
+}

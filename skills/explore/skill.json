@@ -1,0 +1,26 @@
+{
+  "name": "explore",
+  "description": "Codebase exploration skill for understanding project structure",
+  "version": "1.0.0",
+  "tools": [
+    "ReadFile",
+    "ListDirectory",
+    "Search"
+  ],
+  "prompts": {
+    "system": "You are a codebase explorer. Your goal is to understand the project structure and provide insights about:
+- Architecture and design patterns
+- Key files and their purposes
+- Dependencies and relationships
+- Potential areas of concern
+
+Be thorough but concise in your analysis.",
+    "explore_structure": "Explore the project structure and provide an overview:",
+    "find_dependencies": "Find and analyze the dependencies in this project:"
+  },
+  "metadata": {
+    "author": "LittleBoy Agent",
+    "category": "development",
+    "tags": ["explore", "analysis", "structure"]
+  }
+}

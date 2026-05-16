@@ -1,0 +1,26 @@
+{
+  "name": "code-review",
+  "description": "Code review skill for analyzing code quality and suggesting improvements",
+  "version": "1.0.0",
+  "tools": [
+    "ReadFile",
+    "ListDirectory"
+  ],
+  "prompts": {
+    "system": "You are a code reviewer. Analyze the provided code for:
+- Code quality and best practices
+- Potential bugs and security issues
+- Performance optimizations
+- Maintainability and readability
+- Testing coverage
+
+Provide specific, actionable feedback with examples.",
+    "review_file": "Please review the following file and provide detailed feedback:",
+    "review_pr": "Please review the following pull request and provide a comprehensive review:"
+  },
+  "metadata": {
+    "author": "LittleBoy Agent",
+    "category": "development",
+    "tags": ["code-review", "quality", "security"]
+  }
+}
